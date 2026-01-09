@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rule The Exchange</title>
+
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background-image: url(./bg.jpg);
+    background-position: 100%;
+    background-size: cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.section{
+    width:90%;
+    color:#fff;
+}
+
+.section h1{
+    text-align: center;
+    margin-bottom:40px;
+    font-size:32px;
+    font-weight:600;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+    margin-bottom:60px;
+}
+
+.card{
+    background:#fff;
+    color:#333;
+    padding:30px;
+    border-radius:4px;
+    display:grid;
+    grid-template-columns:120px 1fr;
+    gap:80px;
+    align-items:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card h3{
+    margin-bottom:10px;
+    font-size:20px;
+}
+
+.card p{
+    color:#666;
+    line-height:1.6;
+    font-size:15px;
+}
+
+.bottom-text{
+    font-size:26px;
+    margin-bottom:30px;
+    text-align: center;
+}
+
+button{
+    display: block;
+    margin: auto;
+    background: rgb(37, 196, 37);
+    border:none;
+    padding:15px 40px;
+    border-radius:30px;
+    font-size:16px;
+    color:#fff;
+    cursor:pointer;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+button:hover{
+    background:rgb(28, 171, 28);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="section">
+
+    <h1>Rule The Exchange</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <div><img src="./books.png" alt="image not found" width="160px"></div>
+            <div>
+                <h3>Knowledge Base</h3>
+                <p>
+                    Sharpen up your trading know-how with our comprehensive
+                    Knowledge Base containing helpful instructions and tutorials.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div><img src="./chat.png" alt="image not found" height="160px"></div>
+            <div>
+                <h3>24/7 Support</h3>
+                <p>
+                    We're here for you when you need us with 24/7 Support via
+                    both live chat and help desk.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="bottom-text">
+        
+        You'll wonder how you ever<br>lived without us
+    </div>
+
+    <button>Get Started for Free</button>
+
+</div>
+
+</body>
+</html>
